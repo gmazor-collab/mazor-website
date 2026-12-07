@@ -191,10 +191,11 @@
       "publishDate": "4.7.2024 (ס\"ח 3238)",
       "effectiveDate": "4.7.2024, יום הפרסום (לא נמצאה בחוק המתקן הוראת תחילה אחרת)",
       "link": "https://main.knesset.gov.il/apps/legislation/main/laws/2000416",
-      "status": "draft",
+      "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-07T01:27:59.865Z",
-      "updatedAt": "2026-12-07T01:27:59.865Z"
+      "updatedAt": "2026-12-07T01:30:04.089Z",
+      "updatedBy": "admin"
     },
     {
       "id": "leg_1796606881325115",
@@ -233,5 +234,5 @@
       "updatedBy": "admin"
     }
   ],
-  "updated_at": "2026-12-07T01:29:59.139Z"
+  "updated_at": "2026-12-07T01:30:04.089Z"
 }
