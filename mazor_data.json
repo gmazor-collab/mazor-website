@@ -208,10 +208,11 @@
       "effectiveDate": "",
       "link": "https://main.knesset.gov.il/apps/legislation/main/laws/2001072",
       "missing": "מועד התחילה של התיקון – טרם אומת מתוך החוק המתקן",
-      "status": "draft",
+      "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-07T01:28:01.325Z",
-      "updatedAt": "2026-12-07T01:28:01.325Z"
+      "updatedAt": "2026-12-07T01:29:59.139Z",
+      "updatedBy": "admin"
     },
     {
       "id": "leg_1796606882615985",
@@ -232,5 +233,5 @@
       "updatedBy": "admin"
     }
   ],
-  "updated_at": "2026-12-07T01:29:54.060Z"
+  "updated_at": "2026-12-07T01:29:59.139Z"
 }
