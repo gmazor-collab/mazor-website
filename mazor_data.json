@@ -140,12 +140,12 @@
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-07T00:25:36.679Z",
-      "updatedAt": "2026-12-07T01:20:36.588Z",
+      "updatedAt": "2026-12-07T01:20:47.717Z",
       "source": "agent",
-      "rulingUrl": "https://supremedecisions.court.gov.il/Home/Download?path=NetVerdicts/2026/12/2/2026-9-48211-4-2&fileName=49d0b9cd31614c22b9f749a8c6dc3ec9&type=4",
+      "rulingUrl": "https://supremedecisions.court.gov.il/Home/Download?path=NetVerdicts/2026/12/2/2026-9-48211-4-2&fileName=49d0b9cd31614c22b9f749a8c6dc3ec9&type=2",
       "updatedBy": "agent"
     }
   ],
   "mazor_legislation": [],
-  "updated_at": "2026-12-07T01:20:36.588Z"
+  "updated_at": "2026-12-07T01:20:47.717Z"
 }
