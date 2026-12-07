@@ -225,11 +225,12 @@
       "effectiveDate": "שישה חודשים מיום התחילה (סעיף 37 לחוק המתקן, פרק ו'), כלומר סוף ספטמבר 2026",
       "link": "https://main.knesset.gov.il/apps/legislation/main/laws/2000596",
       "missing": "לאמת את התאריך המדויק",
-      "status": "draft",
+      "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-07T01:28:02.615Z",
-      "updatedAt": "2026-12-07T01:28:02.615Z"
+      "updatedAt": "2026-12-07T01:29:54.060Z",
+      "updatedBy": "admin"
     }
   ],
-  "updated_at": "2026-12-07T01:28:02.740Z"
+  "updated_at": "2026-12-07T01:29:54.060Z"
 }
