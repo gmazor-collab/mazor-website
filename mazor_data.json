@@ -175,10 +175,11 @@
       "publishDate": "29.7.2026 (ס\"ח 3577, 3576)",
       "effectiveDate": "29.7.2026, יום הפרסום (אין בחוקים המתקנים הוראת תחילה אחרת); הוראת השעה בתיקון 171 לשנה",
       "link": "https://main.knesset.gov.il/apps/legislation/main/laws/2000613",
-      "status": "draft",
+      "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-07T01:27:58.398Z",
-      "updatedAt": "2026-12-07T01:27:58.398Z"
+      "updatedAt": "2026-12-07T01:30:29.645Z",
+      "updatedBy": "admin"
     },
     {
       "id": "leg_1796606879865768",
@@ -234,5 +235,5 @@
       "updatedBy": "admin"
     }
   ],
-  "updated_at": "2026-12-07T01:30:04.089Z"
+  "updated_at": "2026-12-07T01:30:29.645Z"
 }
