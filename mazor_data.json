@@ -159,10 +159,11 @@
       "effectiveDate": "1.10.2024 לפי סעיף 116(א) לחוק המתקן (שר האוצר הוסמך לדחות בעד 3 חודשים)",
       "link": "https://main.knesset.gov.il/apps/legislation/main/laws/2000293",
       "missing": "לוודא אם יום התחילה נדחה בצו",
-      "status": "draft",
+      "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-07T01:27:56.531Z",
-      "updatedAt": "2026-12-07T01:27:56.531Z"
+      "updatedAt": "2026-12-07T01:30:38.179Z",
+      "updatedBy": "admin"
     },
     {
       "id": "leg_1796606878398671",
@@ -235,5 +236,5 @@
       "updatedBy": "admin"
     }
   ],
-  "updated_at": "2026-12-07T01:30:29.645Z"
+  "updated_at": "2026-12-07T01:30:38.180Z"
 }
