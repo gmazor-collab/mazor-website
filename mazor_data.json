@@ -613,11 +613,11 @@
       "effectiveDate": "טרם הוכרע: בקובץ נדפס \"1 בינואר 2026\" לצד כ״ב בטבת התשפ״ז",
       "link": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/enEOtoaEgLe3BcjY8vS2QDpT~5UJtXfVJFT3zQMDQjI=",
       "source": "https://www.gov.il/he/Departments/DynamicCollectors/gazette-official?BookletNum=12623&skip=0&FolderType=3",
-      "status": "pending",
+      "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-27T08:13:44.957Z",
-      "updatedAt": "2026-12-27T08:17:56.238Z",
-      "updatedBy": "agent"
+      "updatedAt": "2026-12-27T09:24:36.495Z",
+      "updatedBy": "admin"
     },
     {
       "id": "leg_1798359227210316",
@@ -671,7 +671,7 @@
       "updatedAt": "2026-12-27T08:13:50.744Z"
     }
   ],
-  "updated_at": "2026-12-27T08:17:56.238Z",
+  "updated_at": "2026-12-27T09:24:36.496Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
