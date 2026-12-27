@@ -544,11 +544,11 @@
       "publishDate": "2026-12-16",
       "link": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/enEOtoaEgLe3BcjY8vS2QO3ZFlYcMnSFA1ntS4d5KKY=",
       "source": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/enEOtoaEgLe3BcjY8vS2QOcXjUjoWKOWcgxgFvb1mxI=",
-      "status": "pending",
+      "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-17T10:07:24.598Z",
-      "updatedAt": "2026-12-21T07:44:25.945Z",
-      "updatedBy": "agent"
+      "updatedAt": "2026-12-27T09:29:38.160Z",
+      "updatedBy": "admin"
     },
     {
       "id": "leg_1798098815979468",
@@ -587,7 +587,7 @@
       "updatedBy": "admin"
     }
   ],
-  "updated_at": "2026-12-27T09:29:19.667Z",
+  "updated_at": "2026-12-27T09:29:38.160Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
