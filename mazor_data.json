@@ -579,10 +579,11 @@
       "effectiveDate": "1.1.2027 (מועד הנוסח הקבוע בהודעה)",
       "link": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/enEOtoaEgLe3BcjY8vS2QB85UKQAruvchlLVgjEmIa4=",
       "source": "https://www.gov.il/he/Departments/DynamicCollectors/gazette-official?BookletNum=12620&skip=0&FolderType=3",
-      "status": "pending",
+      "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-24T07:53:35.979Z",
-      "updatedAt": "2026-12-24T07:53:35.979Z"
+      "updatedAt": "2026-12-27T09:29:09.868Z",
+      "updatedBy": "admin"
     },
     {
       "id": "leg_1798359224957897",
@@ -603,7 +604,7 @@
       "updatedBy": "admin"
     }
   ],
-  "updated_at": "2026-12-27T09:26:47.501Z",
+  "updated_at": "2026-12-27T09:29:09.868Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
