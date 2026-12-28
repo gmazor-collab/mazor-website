@@ -571,14 +571,14 @@
       "lawType": "הודעה",
       "section": "תקנה 12(א) לתקנות המתווכים במקרקעין, התשנ״ז-1997, כנוסחה מיום 1.1.2027; תקנה 12(ה) לתקנות",
       "publishDate": "2026-12-24",
-      "effectiveDate": "טרם הוכרע: בקובץ נדפס \"1 בינואר 2026\" לצד כ״ב בטבת התשפ״ז",
+      "effectiveDate": "1 בינואר 2026 (כפי שנדפס בקובץ התקנות) / כ״ב בטבת התשפ״ז (1 בינואר 2027)",
       "link": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/enEOtoaEgLe3BcjY8vS2QDpT~5UJtXfVJFT3zQMDQjI=",
       "source": "https://www.gov.il/he/Departments/DynamicCollectors/gazette-official?BookletNum=12623&skip=0&FolderType=3",
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-27T08:13:44.957Z",
-      "updatedAt": "2026-12-27T09:24:36.495Z",
-      "updatedBy": "admin"
+      "updatedAt": "2026-12-28T08:18:14.398Z",
+      "updatedBy": "agent"
     },
     {
       "id": "leg_1798445128574299",
@@ -598,7 +598,7 @@
       "updatedAt": "2026-12-28T08:05:28.574Z"
     }
   ],
-  "updated_at": "2026-12-28T08:05:28.756Z",
+  "updated_at": "2026-12-28T08:18:14.398Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
