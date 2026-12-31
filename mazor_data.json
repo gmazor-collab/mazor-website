@@ -392,8 +392,10 @@
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-23T15:27:16.354Z",
-      "updatedAt": "2026-12-23T15:27:16.354Z",
-      "source": "agent"
+      "updatedAt": "2026-12-31T14:35:29.042Z",
+      "source": "agent",
+      "priorCases": "ת״א 46469-06-23 (בית משפט השלום בתל אביב-יפו)",
+      "updatedBy": "agent"
     },
     {
       "id": "art_1798133418019102",
@@ -784,7 +786,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T14:35:26.974Z",
+  "updated_at": "2026-12-31T14:35:29.042Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
