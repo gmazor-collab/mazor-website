@@ -599,8 +599,10 @@
       "status": "draft",
       "createdBy": "agent",
       "createdAt": "2026-12-31T14:16:18.441Z",
-      "updatedAt": "2026-12-31T14:16:18.441Z",
-      "source": "agent"
+      "updatedAt": "2026-12-31T14:26:15.118Z",
+      "source": "agent",
+      "priorCases": "ע״א 26236-02-26 (מחוזי נצרת); ת״א 48902-01-22 (שלום נצרת)",
+      "updatedBy": "agent"
     },
     {
       "id": "art_1798726580584604",
@@ -759,7 +761,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T14:16:20.775Z",
+  "updated_at": "2026-12-31T14:26:15.118Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
