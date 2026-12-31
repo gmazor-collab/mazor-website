@@ -250,9 +250,10 @@
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-15T14:18:09.903Z",
-      "updatedAt": "2026-12-15T14:22:51.022Z",
+      "updatedAt": "2026-12-31T15:42:16.680Z",
       "source": "agent",
-      "updatedBy": "agent"
+      "updatedBy": "agent",
+      "priorCases": "תלה״מ 33092-04-24 (בית המשפט לענייני משפחה בקריות)"
     },
     {
       "id": "art_1797496487637280",
@@ -819,7 +820,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T15:42:14.039Z",
+  "updated_at": "2026-12-31T15:42:16.680Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
