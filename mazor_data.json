@@ -504,8 +504,10 @@
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-29T19:01:01.969Z",
-      "updatedAt": "2026-12-29T19:01:01.969Z",
-      "source": "agent"
+      "updatedAt": "2026-12-31T14:35:12.098Z",
+      "source": "agent",
+      "priorCases": "עמ״נ 1405-11-24; עמ״נ 35610-03-25 (בית המשפט המחוזי בתל אביב-יפו)",
+      "updatedBy": "agent"
     },
     {
       "id": "art_1798570865662115",
@@ -768,7 +770,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T14:35:09.668Z",
+  "updated_at": "2026-12-31T14:35:12.098Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
