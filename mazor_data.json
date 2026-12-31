@@ -377,8 +377,10 @@
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-21T14:56:04.222Z",
-      "updatedAt": "2026-12-21T14:56:04.222Z",
-      "source": "agent"
+      "updatedAt": "2026-12-31T15:42:14.038Z",
+      "source": "agent",
+      "priorCases": "תמ״ש 7262-01-23 (בית המשפט לענייני משפחה בקריות)",
+      "updatedBy": "agent"
     },
     {
       "id": "art_1797864966576987",
@@ -817,7 +819,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T14:36:17.279Z",
+  "updated_at": "2026-12-31T15:42:14.039Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
