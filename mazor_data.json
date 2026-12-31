@@ -186,9 +186,10 @@
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-14T18:31:53.723Z",
-      "updatedAt": "2026-12-15T14:22:57.779Z",
+      "updatedAt": "2026-12-31T14:35:58.619Z",
       "source": "agent",
-      "updatedBy": "agent"
+      "updatedBy": "agent",
+      "priorCases": "אין"
     },
     {
       "id": "art_1797273116080612",
@@ -807,7 +808,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T14:35:57.031Z",
+  "updated_at": "2026-12-31T14:35:58.619Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
