@@ -614,8 +614,10 @@
       "status": "draft",
       "createdBy": "agent",
       "createdAt": "2026-12-31T14:16:20.584Z",
-      "updatedAt": "2026-12-31T14:16:20.584Z",
-      "source": "agent"
+      "updatedAt": "2026-12-31T14:26:23.139Z",
+      "source": "agent",
+      "priorCases": "אין",
+      "updatedBy": "agent"
     }
   ],
   "mazor_legislation": [
@@ -761,7 +763,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T14:26:21.361Z",
+  "updated_at": "2026-12-31T14:26:23.139Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
