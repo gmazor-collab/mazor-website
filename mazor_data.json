@@ -8,8 +8,9 @@
       "citation": "ת\"א 77918-01-23 טרביה ואח' נ' אומבאשי ואח', בית המשפט המחוזי חיפה, השופט אחסאן כנעאן",
       "status": "published",
       "createdAt": "2026-04-21T10:32:18.025Z",
-      "updatedAt": "2026-12-15T14:23:20.376Z",
-      "updatedBy": "agent"
+      "updatedAt": "2026-12-31T14:36:08.804Z",
+      "updatedBy": "agent",
+      "priorCases": "אין"
     },
     {
       "id": "art_1778747177410",
@@ -812,7 +813,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T14:36:06.684Z",
+  "updated_at": "2026-12-31T14:36:08.804Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
