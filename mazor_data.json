@@ -104,9 +104,10 @@
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-07T22:59:00.552Z",
-      "updatedAt": "2026-12-15T14:23:07.225Z",
+      "updatedAt": "2026-12-31T15:42:23.959Z",
       "source": "agent",
-      "updatedBy": "agent"
+      "updatedBy": "agent",
+      "priorCases": "צ״ה 31763-04-24 (בית המשפט לעניינים מקומיים בירושלים)"
     },
     {
       "id": "art_179674650838068",
@@ -822,7 +823,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T15:42:21.655Z",
+  "updated_at": "2026-12-31T15:42:23.959Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
