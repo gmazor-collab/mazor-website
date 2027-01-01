@@ -73,9 +73,9 @@
       "status": "published",
       "createdBy": "agent",
       "createdAt": "2026-12-07T00:25:36.679Z",
-      "updatedAt": "2026-12-31T15:42:21.655Z",
+      "updatedAt": "2027-01-01T09:33:32.230Z",
       "source": "agent",
-      "rulingUrl": "https://supremedecisions.court.gov.il/Home/Download?path=NetVerdicts/2026/12/2/2026-9-48211-4-2&fileName=49d0b9cd31614c22b9f749a8c6dc3ec9&type=2",
+      "rulingUrl": "",
       "updatedBy": "agent",
       "priorCases": "עת״מ 1347-02-26 (בית המשפט המחוזי מרכז-לוד)"
     },
@@ -798,7 +798,7 @@
       "updatedBy": "agent"
     }
   ],
-  "updated_at": "2026-12-31T19:43:42.430Z",
+  "updated_at": "2027-01-01T09:33:32.230Z",
   "mazor_guides": [
     {
       "id": "gd_1796685045336974",
